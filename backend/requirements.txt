@@ -1,0 +1,19 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic-settings==2.7.0
+pypdf==5.1.0
+
+langchain-core>=0.3.30,<0.4
+langchain-text-splitters>=0.3.5,<0.4
+langchain-community>=0.3.14,<0.4
+langchain-chroma>=0.2.0,<0.3
+rank-bm25==0.2.2
+fastembed==0.5.1
+flashrank==0.2.10
+
+# LLM providers (all optional at runtime; selected via LLM_PROVIDER)
+langchain-groq>=0.2.3,<0.3
+langchain-google-genai>=2.0.8,<3
+langchain-anthropic>=0.3.3,<0.4
+langchain-openai>=0.3.0,<0.4
